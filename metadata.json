@@ -1,0 +1,6 @@
+{
+  "name": "DuePing — Get Paid Without Chasing",
+  "description": "Accounts receivable and payment collection platform for Indian freelancers, consultants, and digital agencies with INR tracking, WhatsApp-assisted follow-ups, and AI payment reminders in English and Hinglish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
